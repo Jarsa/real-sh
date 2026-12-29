@@ -42,6 +42,10 @@
 	path = account-reconcile
 	url = git@github.com:Jarsa/account-reconcile.git
 	branch = 20.0
+[submodule "odoo-cloc"]
+	path = odoo-cloc
+	url = git@github.com:Jarsa/odoo-cloc.git
+	branch = 20.0
 [submodule "real"]
 	path = real
 	url = git@git.jarsa.com:Jarsa/real.git
